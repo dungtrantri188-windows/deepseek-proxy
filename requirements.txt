@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+git+https://github.com/xtekky/deepseek4free.git
+python-dotenv
